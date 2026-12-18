@@ -1,57 +1,107 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="cs">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Info page &#x2013; Ortho Space</title>
-    <meta content="Ortho Space, Infopage" name="keywords" />
-    <meta name="description" content="Informační stránka pro uživatele" />
-    <meta name="og:image" content="./img/bg1920x1080px.png">
-    <link rel="stylesheet" href="./style.css">
-    <link rel="shortcut icon" href="./img/favicon128x128.png" type="image/x-icon">
+    <meta name="description" content="Informační stránka a rozcestník důležitých IT a firemních odkazů společnosti Ortho Space.">
+    <meta name="theme-color" content="#163f6b">
+    <title>Informační stránka – Ortho Space</title>
+    <link rel="icon" type="image/png" href="./img/favicon128x128.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="./style.css">
 </head>
 
 <body>
-    <img class="logo" src="./img/OrthoSpace_280x60px.png" alt="Logo společnosti">
-    <h1>Informační stránka</h1>
-    <section class="links">
-        <h2>Odkazy</h2>
-        <a href="mailto:helpdesk@orthospace.cz" target="_blank">
-            <img src="./img/reception-desk-icon.svg" alt="Icon for Support ticket mail">
-            <p>
-                &nbsp;Požadavek na&nbsp;IT oddělení
-            </p>
-        </a>
-        <a href="https://outlook.office.com/mail/" target="_blank">
-            <img src="./img/outlook.svg" alt="Logo Outlook Web App">
-            <p>
-                &nbsp;Outlook v&nbsp;prohlížeči
-            </p>
-        </a>
-        <a href="https://support.microsoft.com/en-us/account-billing/download-and-install-the-microsoft-authenticator-app-351498fc-850a-45da-b7b6-27e523b8702a"
-            target="_blank">
-            <img src="./img/ms-auth.png" alt="Logo Microsoft Authenticator app">
-            <p>
-                &nbsp;Microsoft Authenticator
-            </p>
-        </a>
-        <a href="https://www.microsoft.com/cs-cz/microsoft-365/outlook-mobile-for-android-and-ios" target="_blank">
-            <img src="./img/outlook.svg" alt="Logo Outlook">
-            <p>
-                &nbsp;Outlook v&nbsp;telefonu
-            </p>
-        </a>
-    </section>
-    <!-- <footer>
-        Powered by
-        <a href="https://lukasmatuska.cz" target="_blank">
-            Lukáš Matuška
-        </a>
-    </footer> -->
+    <div class="page-wrapper">
+        <header class="site-header">
+            <img
+                class="logo"
+                src="./img/OrthoSpace_280x60px.png"
+                alt="Logo společnosti Ortho Space"
+                width="280"
+                height="60"
+                decoding="async"
+            >
+            <div class="brand-divider" aria-hidden="true"></div>
+            <h1>Informační stránka</h1>
+            <p class="subtitle">Rychlý rozcestník firemních služeb a IT podpory</p>
+        </header>
+
+        <main class="main-content">
+            <section class="links" aria-labelledby="links-heading">
+                <h2 id="links-heading">Důležité odkazy</h2>
+
+                <ul class="links-grid">
+                    <li>
+                        <a id="link-helpdesk" class="link-card link-card--primary" href="mailto:helpdesk@orthospace.cz">
+                            <span class="link-icon" aria-hidden="true">
+                                <img src="./img/reception-desk-icon.svg" alt="" width="36" height="30" decoding="async">
+                            </span>
+                            <span class="link-body">
+                                <span class="link-title">Požadavek na&nbsp;IT oddělení</span>
+                                <span class="link-desc">Napište na helpdesk@orthospace.cz</span>
+                            </span>
+                            <svg class="link-arrow" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                                <path d="M7.5 4.5L13 10L7.5 15.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a id="link-outlook-web" class="link-card" href="https://outlook.office.com/mail/" target="_blank" rel="noopener noreferrer">
+                            <span class="link-icon" aria-hidden="true">
+                                <img src="./img/outlook.svg" alt="" width="36" height="36" decoding="async">
+                            </span>
+                            <span class="link-body">
+                                <span class="link-title">Outlook v&nbsp;prohlížeči</span>
+                                <span class="link-desc">Webový přístup k&nbsp;firemní poště</span>
+                            </span>
+                            <svg class="link-arrow" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                                <path d="M6 14L14 6M14 6H7.5M14 6V12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a id="link-authenticator" class="link-card" href="https://support.microsoft.com/en-us/account-billing/download-and-install-the-microsoft-authenticator-app-351498fc-850a-45da-b7b6-27e523b8702a" target="_blank" rel="noopener noreferrer">
+                            <span class="link-icon" aria-hidden="true">
+                                <img src="./img/ms-auth.png" alt="" width="32" height="38" decoding="async">
+                            </span>
+                            <span class="link-body">
+                                <span class="link-title">Microsoft Authenticator</span>
+                                <span class="link-desc">Stažení a&nbsp;nastavení ověřovací aplikace</span>
+                            </span>
+                            <svg class="link-arrow" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                                <path d="M6 14L14 6M14 6H7.5M14 6V12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a id="link-outlook-mobile" class="link-card" href="https://www.microsoft.com/cs-cz/microsoft-365/outlook-mobile-for-android-and-ios" target="_blank" rel="noopener noreferrer">
+                            <span class="link-icon" aria-hidden="true">
+                                <img src="./img/outlook.svg" alt="" width="36" height="36" decoding="async">
+                            </span>
+                            <span class="link-body">
+                                <span class="link-title">Outlook v&nbsp;telefonu</span>
+                                <span class="link-desc">Mobilní aplikace pro Android a&nbsp;iOS</span>
+                            </span>
+                            <svg class="link-arrow" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                                <path d="M6 14L14 6M14 6H7.5M14 6V12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>Ortho Space &middot; Potřebujete pomoc? Kontaktujte <a href="mailto:helpdesk@orthospace.cz">helpdesk@orthospace.cz</a></p>
+        </footer>
+    </div>
 </body>
 
 </html>
